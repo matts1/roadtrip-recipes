@@ -1,0 +1,58 @@
+## Sunday Dinner – Thai Coconut Curry
+
+### Overview
+
+Green chicken Thai curry and mild yellow vegetarian tofu-chickpea curry with jasmine rice and baked Ho Mai finger food (dairy-free and peanut-free).
+
+### Ingredients
+
+**Shared**
+* `2.5 kg` jasmine rice
+* `6` capsicums, chopped *(4 meat pot / 2 vego pot)*
+* `5` zucchinis, sliced *(3 meat pot / 2 vego pot)*
+* `6 cans` (`2.4 L`) coconut cream *(4 cans meat pot / 2 cans vego pot)*
+* `2 tbsp` light olive oil *(1 tbsp meat pot / 1 tbsp vego pot)*
+
+**Meat (~20 servings)**
+* `2.5 kg` chicken thigh fillets, diced
+* `4 tins` Maesri Green Curry Paste *(or `4 tins` Maesri Red — check label for peanut traces)*
+
+**Vego (~8–10 servings — mild, dairy-free & vego)**
+* `900g` Macro Firm Tofu, cubed
+* `2 cans` chickpeas, drained
+* `1 jar` (`230g`) Valcom Yellow Curry Paste *(mild, vegetarian/no shrimp paste, peanut-free)*
+
+**Sides**
+* `3 boxes` Ho Mai Vegetarian Crowd Pleasers Entertainer *(check label for peanut traces)*
+
+### Recipe
+
+Start **~45 mins before serving** (prep takes ~20–25 mins before cooking):
+
+1. **Rice (~45 mins before):**
+   1. [ ] Cook `2 kg` jasmine rice in two `1 kg` batches across rice cookers/pots (hold `500g` dry rice to top up only if running low).
+2. **Prep (~40 mins before):**
+   1. [ ] Preheat the oven to `180–200°C` (fan-forced).
+   2. [ ] Cut the `2.5 kg` chicken thighs into bite-sized pieces.
+   3. [ ] Chop the `6` capsicums and slice the `5` zucchinis into bite-sized pieces (split 4:2 capsicums and 3:2 zucchinis between meat and vego pots).
+   4. [ ] Cube the `900g` firm tofu into bite-sized pieces.
+3. **Meat Curry (~25 mins before):**
+   1. [ ] Heat `1 tbsp` light olive oil in a very large pot over medium-high heat and fry `4 tins` Maesri Green Curry Paste for 1–2 mins until fragrant.
+   2. [ ] Add the diced chicken and cook dry/seared for ~5–6 mins until lightly browned on the outside.
+   3. [ ] Add `4 cans` coconut cream, `4` chopped capsicums, and `3` sliced zucchinis.
+   4. [ ] Simmer for ~12–15 mins (stirring occasionally) until the chicken is cooked through and veggies are tender.
+4. **Vego Curry (~20 mins before):**
+   1. [ ] Heat `1 tbsp` light olive oil in a large pot over medium-high heat and fry `1 jar` Valcom Yellow Curry Paste for 1–2 mins until fragrant.
+   2. [ ] Add the `2 cans` coconut cream, `900g` cubed tofu, `2 cans` chickpeas, `2` chopped capsicums, and `2` sliced zucchinis.
+   3. [ ] Simmer gently for ~10–12 mins (stirring gently so tofu stays intact) until veggies are tender.
+5. **Entrees (~20 mins before):**
+   1. [ ] Line 2–3 baking trays with baking paper and arrange the `3 boxes` (`132` pieces) of frozen Ho Mai Vegetarian Crowd Pleasers in a single layer (bake in 2 batches if your oven only fits 2 trays).
+   2. [ ] Bake for ~12–15 mins, turning halfway, until golden and piping hot.
+
+### Production Line
+
+1. Bowls
+2. Jasmine rice
+3. Green chicken Thai curry
+4. Mild yellow tofu & chickpea curry (vego)
+5. Baked Ho Mai spring rolls & samosas

@@ -1,4 +1,4 @@
-## Sunday Dinner – Thai Coconut Curry
+## Monday Dinner – Thai Coconut Curry
 
 ### Overview
 
@@ -10,7 +10,9 @@ Green chicken Thai curry and mild yellow vegetarian tofu-chickpea curry with jas
 * `2.5 kg` jasmine rice
 * `6` capsicums, chopped *(4 meat pot / 2 vego pot)*
 * `5` zucchinis, sliced *(3 meat pot / 2 vego pot)*
+* `600g` trimmed green beans, halved *(400g meat pot / 200g vego pot)*
 * `6 cans` (`2.4 L`) coconut cream *(4 cans meat pot / 2 cans vego pot)*
+* `4 tbsp` soy sauce *(2 tbsp meat pot / 2 tbsp vego pot)*
 * `2 tbsp` light olive oil *(1 tbsp meat pot / 1 tbsp vego pot)*
 
 **Meat (~20 servings)**
@@ -34,16 +36,16 @@ Start **~45 mins before serving** (prep takes ~20–25 mins before cooking):
 2. **Prep (~40 mins before):**
    1. [ ] Preheat the oven to `180–200°C` (fan-forced).
    2. [ ] Cut the `2.5 kg` chicken thighs into bite-sized pieces.
-   3. [ ] Chop the `6` capsicums and slice the `5` zucchinis into bite-sized pieces (split 4:2 capsicums and 3:2 zucchinis between meat and vego pots).
+   3. [ ] Chop the `6` capsicums, slice the `5` zucchinis, and trim/halve the `600g` green beans into bite-sized pieces (split `4:2` capsicums, `3:2` zucchinis, and `400g:200g` green beans between meat and vego pots).
    4. [ ] Cube the `900g` firm tofu into bite-sized pieces.
 3. **Meat Curry (~25 mins before):**
    1. [ ] Heat `1 tbsp` light olive oil in a very large pot over medium-high heat and fry `4 tins` Maesri Green Curry Paste for 1–2 mins until fragrant.
    2. [ ] Add the diced chicken and cook dry/seared for ~5–6 mins until lightly browned on the outside.
-   3. [ ] Add `4 cans` coconut cream, `4` chopped capsicums, and `3` sliced zucchinis.
+   3. [ ] Add `4 cans` coconut cream, `2 tbsp` soy sauce, `4` chopped capsicums, `3` sliced zucchinis, and `400g` halved green beans.
    4. [ ] Simmer for ~12–15 mins (stirring occasionally) until the chicken is cooked through and veggies are tender.
 4. **Vego Curry (~20 mins before):**
    1. [ ] Heat `1 tbsp` light olive oil in a large pot over medium-high heat and fry `1 jar` Valcom Yellow Curry Paste for 1–2 mins until fragrant.
-   2. [ ] Add the `2 cans` coconut cream, `900g` cubed tofu, `2 cans` chickpeas, `2` chopped capsicums, and `2` sliced zucchinis.
+   2. [ ] Add the `2 cans` coconut cream, `2 tbsp` soy sauce, `900g` cubed tofu, `2 cans` chickpeas, `2` chopped capsicums, `2` sliced zucchinis, and `200g` halved green beans.
    3. [ ] Simmer gently for ~10–12 mins (stirring gently so tofu stays intact) until veggies are tender.
 5. **Entrees (~20 mins before):**
    1. [ ] Line 2–3 baking trays with baking paper and arrange the `3 boxes` (`132` pieces) of frozen Ho Mai Vegetarian Crowd Pleasers in a single layer (bake in 2 batches if your oven only fits 2 trays).

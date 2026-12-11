@@ -15,7 +15,7 @@ Self-serve breakfast bar across 4 mornings (leftovers from the previous day's me
 * Block cheddar cheese + block dairy-free cheddar
 * Fresh fruit (bananas, apples, oranges)
 * Small jars of spreads (jam, honey, Nutella — *check Nutella label for Shaun's peanut allergy*)
-* Sliced ham
+* Ham
 * Eggs *(DIY pan-fry)*
 
 ### Recipe

@@ -7,8 +7,8 @@ No-cook build-your-own Lebanese wraps with sliced ham, tinned tuna, any leftover
 ### Ingredients
 
 * `30` Lebanese bread rounds
-* `1.5 kg` sliced ham *(plus any leftover chicken from Sunday Salad Bar)*
-* `4 × 185g` tins tuna in springwater, drained
+* `1 kg` sliced deli ham *(plus any leftover chicken from Sunday Salad Bar)*
+* `1.7 kg` (`4` large tins) tuna in springwater, drained
 * `2 cans` chickpeas, drained & rinsed
 * `3 cans` black beans, drained & rinsed
 * `4 cans` sweet corn, drained

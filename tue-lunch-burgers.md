@@ -24,7 +24,7 @@ BBQ or pan-fried beef and veggie burgers with simple toppings, oven fries, and a
 **Sides**
 * `2.5 kg` frozen straight-cut oven fries
 * Mixed salad leaves
-* Salad dressings (Caesar, Ranch, dairy-free vinaigrette)
+* Salad dressings (Caesar, Ranch, dairy-free honey mustard)
 
 ### Recipe
 
@@ -53,5 +53,5 @@ BBQ or pan-fried beef and veggie burgers with simple toppings, oven fries, and a
 8. Sliced tomatoes
 9. Sliced dill pickles
 10. Oven fries
-11. Mixed salad leaves & dressings (Caesar, Ranch, dairy-free vinaigrette)
+11. Mixed salad leaves & dressings (Caesar, Ranch, dairy-free honey mustard)
 12. Sauces (tomato sauce, mayonnaise, garlic aioli)

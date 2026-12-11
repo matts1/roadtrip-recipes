@@ -16,13 +16,13 @@ Build-your-own salad bar with iceberg lettuce, mixed leaves, marinated roast chi
 * `1 tbsp` dried oregano *(for chicken marinade)*
 * `2 tbsp` light olive oil *(for chicken marinade)*
 * Salt & black pepper
-* `1 kg` sliced ham, diced
+* `1 kg` boneless leg ham, diced
 * `1 can` chickpeas, drained & rinsed
 * `2 cans` black beans, drained & rinsed
 * `20` eggs *(1 per person)*
 * `4` garlic bread baguettes *(use margarine-based e.g. Woolworths Essentials; check label is dairy-free)*
 * Grated or shaved parmesan
-* Salad dressings (Caesar, Ranch, dairy-free vinaigrette)
+* Salad dressings (Caesar, Ranch, dairy-free honey mustard)
 
 ### Recipe
 
@@ -38,7 +38,7 @@ Start **~45–50 mins before lunch** (or marinate and bake the chicken earlier i
 3. **Salad & Veg Prep (~20 mins before lunch):**
    1. [ ] Chop the `4` iceberg lettuces into large serving bowls.
    2. [ ] Dice the `8` large tomatoes and `6` Lebanese cucumbers into separate bowls.
-   3. [ ] Dice the `1 kg` sliced ham into a bowl.
+   3. [ ] Dice the `1 kg` ham into a bowl.
    4. [ ] Open 1–2 bags of mixed salad leaves (leave remaining bags sealed until needed) and set out all dressings and parmesan on the side.
 
 ### Production Line
@@ -55,5 +55,5 @@ Start **~45–50 mins before lunch** (or marinate and bake the chicken earlier i
 10. Chickpeas
 11. Black beans
 12. Parmesan
-13. Salad dressings (Caesar, Ranch, dairy-free vinaigrette)
+13. Salad dressings (Caesar, Ranch, dairy-free honey mustard)
 14. Garlic bread

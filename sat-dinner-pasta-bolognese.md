@@ -29,7 +29,7 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free creamy mushroom
 * Shredded dairy-free cheese
 * `6` garlic bread baguettes *(use margarine-based e.g. Woolworths Essentials; check label is dairy-free)*
 * Mixed salad leaves
-* Salad dressings (Caesar, Ranch, dairy-free vinaigrette)
+* Salad dressings (Caesar, Ranch, dairy-free honey mustard)
 
 ### Recipe
 
@@ -67,4 +67,4 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free creamy mushroom
 6. Dairy-free cheese
 7. Garlic bread
 8. Mixed salad leaves
-9. Salad dressings (Caesar, Ranch, dairy-free vinaigrette)
+9. Salad dressings (Caesar, Ranch, dairy-free honey mustard)

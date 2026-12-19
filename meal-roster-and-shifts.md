@@ -4,7 +4,7 @@
 
 | Meal | Menu | Head Chef | Cooking / Prep | Cleanup |
 | :--- | :--- | :--- | :--- | :--- |
-| **Sat Dinner** | Pasta Bolognese & Mushroom Sauce | Leanne | Leanne<br>Patrick<br>Jamie<br>Josh | Berenger<br>Emily |
+| **Sat Dinner** | Pasta Bolognese & Zucchini Bean Sauce | Leanne | Leanne<br>Patrick<br>Jamie<br>Josh | Berenger<br>Emily |
 | **Sun Breakfast** | DIY Breakfast Bar | — | — | Nikola |
 | **Sun Lunch** | Salad Bar | Candice | Candice<br>Shaun<br>Jamila | Quinlan<br>Amrita |
 | **Sun Dinner** | Dinner Out | — | — | — |

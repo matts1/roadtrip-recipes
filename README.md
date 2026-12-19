@@ -12,7 +12,6 @@
 
 ## Planning & Logistics
 
-* [Shopping List & Logistics Plan](shopping-list-and-logistics.md)
-* [Equipment & Supplies Checklist](equipment-and-supplies.md)
+* [Shopping List, Packing Checklist & Logistics Plan](shopping-list-and-logistics.md)
 * [Meal Roster & Shift Assignments](meal-roster-and-shifts.md)
 * [Guest Preferences & Departures](form-responses.csv)

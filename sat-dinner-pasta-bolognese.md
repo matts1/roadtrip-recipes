@@ -2,13 +2,13 @@
 
 ### Overview
 
-Buffet pasta dinner with lactose-free beef bolognese, dairy-free creamy mushroom sauce (vego), garlic bread, and salad.
+Buffet pasta dinner with lactose-free beef bolognese, dairy-free zucchini & butter bean sauce (vego), garlic bread, and salad.
 
 ### Ingredients
 
 **Shared**
 * `2.5 kg` rigatoni or penne
-* `4 tbsp` light olive oil *(`2 tbsp` pasta tossing / `2 tbsp` vego mushroom sauce)*
+* `~3 tbsp` light olive oil *(`2 tbsp` pasta tossing / `2 tsp` vego zucchini sauce)*
 * Salt & black pepper
 
 **Meat (~20 servings)**
@@ -19,8 +19,8 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free creamy mushroom
 * `2` beef stock cubes + `500ml` (`2 cups`) boiling water
 
 **Vego (~6–8 servings)**
-* `4` zucchinni (grated)
-* `3 cans` butter beans
+* `4` zucchinis, grated
+* `3 cans` butter beans, drained
 * `2 tbsp` jarred minced garlic
 * `1` lemon (juice)
 
@@ -41,11 +41,11 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free creamy mushroom
    3. [ ] Pour `375ml` red wine into the pot and bubble for 2–3 mins.
    4. [ ] Dissolve `2` beef stock cubes in `500ml` boiling water, then stir into the pot with `1.4 kg` (`2` bottles) passata, salt, and black pepper.
    5. [ ] Simmer gently on low (partially covered, stirring every 10 mins) for ~45 mins until thick and rich.
-3. **Vego Zucchini pasta with beans (~15 mins before eating, if you already grated the zucchini):**
-   1. [ ] Fry zucchini on medium heat (in `2 tsp` olive oil with some chilli flakes if available), add `2 tbsp` minced garlic, cook a few minutes to meld flavours
-   2. [ ] Add drained butter beans into pan 
-   3. [ ] Season with salt and generous black pepper and remove from the heat
-   4. [ ] Squeeze in a lemon
+3. **Vego Zucchini & Butter Bean Sauce (~15 mins before eating, if zucchini is already grated):**
+   1. [ ] Fry grated zucchini over medium heat in `2 tsp` light olive oil (with some chilli flakes if available), add `2 tbsp` minced garlic, and cook for a few mins to meld flavours.
+   2. [ ] Add the `3 cans` drained butter beans into the pan and warm through.
+   3. [ ] Season with salt and generous black pepper, then remove from the heat.
+   4. [ ] Squeeze in the juice of `1` lemon.
 
 4. **Pasta, Garlic Bread & Salad (~25 mins before eating):**
    1. [ ] Put 2 large covered pots of water with `1 tbsp` salt each on high heat to boil (~15 mins).
@@ -62,7 +62,7 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free creamy mushroom
 1. Bowls
 2. Pasta
 3. Beef bolognese
-4. Creamy mushroom sauce (vego)
+4. Zucchini & butter bean sauce (vego)
 5. Parmesan
 6. Dairy-free cheese
 7. Garlic bread

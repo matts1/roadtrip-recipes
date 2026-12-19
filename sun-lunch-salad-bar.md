@@ -19,7 +19,7 @@ Build-your-own salad bar with iceberg lettuce, mixed leaves, marinated roast chi
 * `1 kg` boneless leg ham, diced
 * `1 can` chickpeas, drained & rinsed
 * `2 cans` black beans, drained & rinsed
-* `20` eggs *(1 per person)*
+* `21` eggs *(1 per person)*
 * `4` garlic bread baguettes *(use margarine-based e.g. Woolworths Essentials; check label is dairy-free)*
 * Grated or shaved parmesan
 * Salad dressings (Caesar, Ranch, dairy-free honey mustard)
@@ -34,7 +34,7 @@ Start **~45–50 mins before lunch** (or marinate and bake the chicken earlier i
    3. [ ] Bake the chicken for ~25–30 mins until cooked through, then chop if left whole and set aside to cool slightly.
    4. [ ] Put the `4` garlic bread baguettes in the oven for the last ~10–12 mins until golden and hot.
 2. **Boiled Eggs (~20 mins before lunch):**
-   1. [ ] Boil the `20` eggs in a large pot of water for ~10 mins, then drain and cool in cold water (leave in shells so everyone peels their own).
+   1. [ ] Boil the `21` eggs in a large pot of water for ~10 mins, then drain and cool in cold water (leave in shells so everyone peels their own).
 3. **Salad & Veg Prep (~20 mins before lunch):**
    1. [ ] Chop the `4` iceberg lettuces into large serving bowls.
    2. [ ] Dice the `8` large tomatoes and `6` Lebanese cucumbers into separate bowls.

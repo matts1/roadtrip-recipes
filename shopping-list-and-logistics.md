@@ -48,9 +48,9 @@
 | **Lebanese cucumbers** | **`12 cucumbers`** | Sun L (`6`), Mon L (`6`) | — |
 | **Brown onions** | **`3 medium`** | Sat D (`3` bolognese) | — |
 | **Capsicums** | **`6`** | Mon D (`6`) | — |
-| **Zucchinis** | **`5`** | Mon D (`5`) | — |
+| **Zucchinis** | **`9`** | Sat vego D (`4`) | Mon D (`5`) | — |
+| **Lemon** | **`1`** | Sat vego D (`1`) |
 | **Green beans** | **`600 g`** | Mon D (`600 g`, trimmed & halved) | Buy loose or pre-trimmed packs |
-| **Pre-sliced mushrooms (button / Swiss brown)** | **`1 kg`** | Sat D (`1 kg` vego sauce) | — |
 | **Fresh fruit (bananas, apples, oranges)** | **`7 kg`** | Daily Breakfast (`7 kg`) | Scaled for `77` person-mornings |
 
 ### Meat, Poultry, Seafood & Deli
@@ -109,6 +109,7 @@
 | **Soy sauce** | **`1 bottle`** | Mon D (`4 tbsp` across curries) | Dairy-free & peanut-free |
 | **Canned sweet corn** | **`3.6–4.4 kg`** (`9–11` cans) | Sun L (`1.6 kg`), Mon L (`1.6 kg`), Tue D (`1.2 kg`) | Leftovers carry from Sun L → Mon L → Tue D |
 | **Canned chickpeas** | **`2 kg`** (`5` cans) | Sun L (`400 g`), Mon L (`800 g`), Mon D (`800 g`) | Unified SKU |
+| **Canned butter beans** | **`1.2 kg`** (`3` cans) | Sat D (`1200 g`) |
 | **Canned black beans** | **`3.6 kg`** (`9` cans) | Sun L (`800 g`), Mon L (`1.2 kg`), Tue D (`1.6 kg`) | Unified SKU |
 | **Taco seasoning (Old El Paso)** | **`120 g`** (`4` packets) | Tue D (`120 g` beef only) | — |
 | **Mild/medium salsa** | **`~1 kg`** | Tue D (`~1 kg`) | — |

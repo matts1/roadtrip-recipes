@@ -19,10 +19,10 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free creamy mushroom
 * `2` beef stock cubes + `500ml` (`2 cups`) boiling water
 
 **Vego (~6–8 servings)**
-* `1 kg` sliced button or Swiss brown mushrooms
+* `4` zucchinni (grated)
+* `3 cans` butter beans
 * `2 tbsp` jarred minced garlic
-* `1` vegetable stock cube + `250ml` (`1 cup`) boiling water
-* `500ml` (`1` carton) Flora thickened plant cream
+* `1` lemon (juice)
 
 **Sides**
 * Grated parmesan
@@ -41,12 +41,12 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free creamy mushroom
    3. [ ] Pour `375ml` red wine into the pot and bubble for 2–3 mins.
    4. [ ] Dissolve `2` beef stock cubes in `500ml` boiling water, then stir into the pot with `1.4 kg` (`2` bottles) passata, salt, and black pepper.
    5. [ ] Simmer gently on low (partially covered, stirring every 10 mins) for ~45 mins until thick and rich.
-3. **Vego Mushroom Sauce (~25 mins before eating):**
-   1. [ ] Fry the `1 kg` sliced mushrooms in `2 tbsp` light olive oil in a large frying pan over high heat in 2 batches (~4–5 mins per batch) until browned.
-   2. [ ] Return all mushrooms to the pan over medium heat, add `2 tbsp` minced garlic, and stir for 1 min.
-   3. [ ] Dissolve `1` vegetable stock cube in `250ml` boiling water, then pour into the pan with `500ml` Flora thickened plant cream and simmer 5–8 mins until thickened.
-   4. [ ] Stir in a splash of hot starchy pasta water from the pasta pots if the sauce is too thick.
-   5. [ ] Season generously with salt and black pepper, then keep warm on very low heat.
+3. **Vego Zucchini pasta with beans (~15 mins before eating, if you already grated the zucchini):**
+   1. [ ] Fry zucchini on medium heat (in `2 tsp` olive oil with some chilli flakes if available), add `2 tbsp` minced garlic, cook a few minutes to meld flavours
+   2. [ ] Add drained butter beans into pan 
+   3. [ ] Season with salt and generous black pepper and remove from the heat
+   4. [ ] Squeeze in a lemon
+
 4. **Pasta, Garlic Bread & Salad (~25 mins before eating):**
    1. [ ] Put 2 large covered pots of water with `1 tbsp` salt each on high heat to boil (~15 mins).
    2. [ ] Unwrap the `6` garlic bread baguettes and arrange on baking trays (or wrap in foil, per packet).

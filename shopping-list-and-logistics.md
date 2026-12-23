@@ -132,17 +132,18 @@
 ### Breakfast Pantry
 | Item | Total Quantity | Meal Breakdown (Sat–Wed) | Notes |
 | :--- | :--- | :--- | :--- |
-| **Breakfast cereal** | **`3 family boxes`** | Daily Breakfast (Weet-Bix, Corn Flakes) | — |
+| **Breakfast cereal** | **`1 box chocolate cereal, 1 box weet bix`** | Daily Breakfast | — |
 | **Small jars of spreads** | **`3 small jars`** | Daily Breakfast (`jam`, `honey`, `Nutella`) | **Check Nutella label for Shaun's peanut allergy** |
 
 ### Snacks (All-Day & Roadtrip — Peanut-Free)
 | Item | Total Quantity | Usage | Notes |
 | :--- | :--- | :--- | :--- |
-| **Potato chips (share bags)** | **`~1.4 kg`** (`8` large bags) | All-day & evening snacks | Mix of Original Salted, Salt & Vinegar (DF), Honey Soy, Sweet Chilli; check peanut-free |
+| **Potato chips (share bags)** | **`~1.4 kg`** (`8` large bags) | All-day & evening snacks | Salt & Vinegar (DF), Honey Soy, Sweet Chilli; check peanut-free |
 | **Pretzels, Shapes & rice crackers** | **`4 packs`** | All-day snacks | Include plain pretzels & plain rice crackers (DF & peanut-free) |
 | **Popcorn (pre-popped share bags)** | **`3 large bags`** | All-day / movie snacks | E.g., Cobs Sea Salt / Lightly Salted (DF, vego & peanut-free) |
 | **Extra snack dips & crackers** | **`~500 g` dips + `2 packs` crackers** | Afternoon snacks | E.g., extra hummus (DF) + French onion/tzatziki + water/rice crackers |
 | **Sweet biscuits** | **`6 packs`** | Afternoon tea & dessert | Mix including **Oreos** (`2` packs — DF & peanut-free) + Tim Tams / Mint Slice / Scotch Finger |
+| **Smores** | **`6 packs`** | Afternoon tea & dessert
 | **Lollies (share bags)** | **`4 large bags`** | Roadtrip & evening snacks | E.g., Allen's Snakes / Party Mix / Sour Patch (DF & peanut-free; include vego-friendly bags) |
 
 ### Drinks (All-Day, Breakfast & Hot Drinks)
@@ -150,10 +151,8 @@
 
 | Item | Total Quantity | Usage | Notes | Source (Airbnb / BYO / Buy) |
 | :--- | :--- | :--- | :--- | :--- |
-| **Soft drinks (cans or bottles)** | **`~20 L`** (`~60` cans or mixed bottles) | All-day drinks (Sat–Wed) | Mix of Coke, Coke Zero, Lemonade/Sprite, Solo/Ginger Beer | Buy |
-| **Sparkling / soda water** | **`12 L`** | All-day drinks | Plain & lime sparkling | Buy |
-| **Fruit juice** | **`6 L`** | Daily Breakfast & daytime | `4 L` orange juice, `2 L` apple juice | Buy |
-| **Cordial** | **`2 L`** | Easy crowd drink | E.g., Lemon or Raspberry | Buy |
+| **Soft drinks (cans or bottles)** | **`~20 L`** (`~60` cans or mixed bottles) | All-day drinks (Sat–Wed) | Mix of Coke no sugar, Lemonade/Sprite, Solo/Ginger Beer | Buy |
+| **Fruit juice** | **`6 L`** | Daily Breakfast & daytime | `4 L` orange juice | Buy |
 | **Ice** | **`10–20 kg`** (`2–4` bags) | Esky & cold drinks | Buy near Airbnb on arrival | Buy |
 | **Instant coffee** | **`400 g jar`** | All-day hot drinks | Check if Airbnb provides enough | |
 | **Tea bags** | **`100 pack`** | All-day hot drinks | Check if Airbnb provides enough | |
@@ -172,8 +171,6 @@
 | **Ziploc bags (large + medium)** | **`1–2 boxes`** | Storing opened cheeses, wraps, ham, leftover chicken & leftovers | |
 | **Baking paper** | **`1 roll`** | `Sat D` garlic bread, `Sun L` chicken/garlic bread, `Mon D` Ho Mai, `Tue L` `2.5 kg` fries | |
 | **Aluminium foil** | **`1 roll`** | Keeping batches warm, BBQ vego patty barrier | |
-| **Blue painter's tape** | **`1 roll`** | Day 1 "One Cup per Person" system + DF/vego labels (peels cleanly, no residue) | |
-| **Sharpies (permanent markers)** | **`2`** | Cup names + DF/vego labels | |
 
 ### Cooking Equipment & Utensils
 | Item | Quantity Needed | Notes / Usage | Source (Airbnb / BYO / Buy) |

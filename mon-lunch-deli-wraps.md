@@ -15,8 +15,8 @@ No-cook build-your-own Lebanese wraps with sliced ham, tinned tuna, any leftover
 * Hummus
 * Garlic aioli *(check label is dairy-free)*
 * Sriracha
-* Grated tasty cheese
-* Dairy-free grated cheddar
+* Tasty cheddar cheese, grated *(from block)*
+* Dairy-free cheddar, grated *(from block)*
 * `2` whole iceberg lettuces, shredded
 * `8` large tomatoes, sliced
 * `6` Lebanese cucumbers, sliced
@@ -26,7 +26,8 @@ No-cook build-your-own Lebanese wraps with sliced ham, tinned tuna, any leftover
 1. [ ] Shred the `2` iceberg lettuces into a bowl.
 2. [ ] Slice the `8` tomatoes onto a platter.
 3. [ ] Slice the `6` Lebanese cucumbers onto a platter.
-4. [ ] Set everything out along the production line right before serving (keep ham, tuna, leftover chicken, cheeses, hummus, and garlic aioli refrigerated until ready).
+4. [ ] Grate block tasty cheddar and block dairy-free cheddar into separate labelled bowls.
+5. [ ] Set everything out along the production line right before serving (keep ham, tuna, leftover chicken, cheeses, hummus, and garlic aioli refrigerated until ready).
 
 ### Production Line
 

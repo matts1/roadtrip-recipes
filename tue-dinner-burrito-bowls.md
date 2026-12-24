@@ -7,7 +7,7 @@ Build-your-own burrito bowls with butter rice, taco beef, black beans, sweet cor
 ### Ingredients
 
 * `1.5 kg` jasmine rice
-* `150g` plant butter *(e.g., Nuttelex — dairy-free)*
+* `250g` plant butter *(e.g., Nuttelex — dairy-free)*
 * `2 kg` beef mince
 * `4 packets` taco seasoning *(e.g., Old El Paso)*
 * `4 cans` black beans, drained & rinsed
@@ -17,8 +17,8 @@ Build-your-own burrito bowls with butter rice, taco beef, black beans, sweet cor
 * Mild/medium salsa
 * Dairy-free guacamole or smashed avocado *(e.g., Avofresh or Holy Moly — avoid Chris')*
 * Sour cream
-* Grated tasty cheese
-* Dairy-free grated cheddar *(e.g., BioCheese)*
+* Tasty cheddar cheese, grated *(from block)*
+* Dairy-free cheddar, grated *(from block, e.g., BioCheese)*
 * Plain salted corn chips *(dairy-free)*
 
 ### Recipe
@@ -27,7 +27,7 @@ Build-your-own burrito bowls with butter rice, taco beef, black beans, sweet cor
    1. [ ] Move frozen `2 kg` beef mince to the fridge to thaw.
 2. **Butter Rice (~35 mins before serving):**
    1. [ ] Cook `1.5 kg` jasmine rice (e.g., in two `750g` batches across rice cookers or pots).
-   2. [ ] Stir `150g` plant butter and a pinch of salt through the hot rice, then cover to keep warm.
+   2. [ ] Stir `250g` plant butter and a pinch of salt through the hot rice, then cover to keep warm.
 3. **Taco Beef (~25 mins before serving):**
    1. [ ] Brown `2 kg` beef mince in 2 batches over medium-high heat until no pink remains and excess liquid cooks off (`~10–12 mins`).
    2. [ ] Return all browned beef to one large pot.
@@ -37,7 +37,8 @@ Build-your-own burrito bowls with butter rice, taco beef, black beans, sweet cor
 4. **Cold Prep (~15 mins before serving):**
    1. [ ] Shred the `2` iceberg lettuces into a serving bowl.
    2. [ ] Dice the `5` large tomatoes into a serving bowl.
-   3. [ ] Set out room-temp items (black beans, sweet corn, salsa, corn chips) and keep refrigerated items (guacamole, sour cream, cheeses) chilled until right before serving.
+   3. [ ] Grate block tasty cheddar and block dairy-free cheddar into separate labelled bowls.
+   4. [ ] Set out room-temp items (black beans, sweet corn, salsa, corn chips) and keep refrigerated items (guacamole, sour cream, cheeses) chilled until right before serving.
 
 ### Production Line
 

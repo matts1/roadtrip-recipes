@@ -14,15 +14,15 @@ Build-your-own salad bar with iceberg lettuce, mixed leaves, marinated roast chi
 * `2 kg` chicken thigh fillets
 * `1 tbsp` jarred minced garlic *(for chicken marinade)*
 * `1 tbsp` dried oregano *(for chicken marinade)*
-* `2 tbsp` light olive oil *(for chicken marinade)*
+* `2 tbsp` cooking oil *(for chicken marinade)*
 * Salt & black pepper
-* `1 kg` boneless leg ham, diced
+* `1 kg` sliced ham, diced
 * `1 can` chickpeas, drained & rinsed
 * `2 cans` black beans, drained & rinsed
 * `21` eggs *(1 per person)*
-* `4` garlic bread baguettes *(use margarine-based e.g. Woolworths Essentials; check label is dairy-free)*
+* `4` garlic bread baguettes *(use margarine-based e.g. Coles Simply Garlic Bread; check label is dairy-free)*
 * Grated or shaved parmesan
-* Salad dressings (Caesar, Ranch, dairy-free honey mustard)
+* Salad dressings (Caesar, Coleslaw, DF French, DF Italian, DF Roasted Sesame)
 
 ### Recipe
 
@@ -30,7 +30,7 @@ Start **~45–50 mins before lunch** (or marinate and bake the chicken earlier i
 
 1. **Chicken & Garlic Bread (~45–50 mins before lunch):**
    1. [ ] Preheat the oven to `200°C` (`180°C` fan).
-   2. [ ] Cut the `2 kg` chicken thighs into bite-sized pieces (or leave whole to chop after baking) and toss on a lined baking tray with `2 tbsp` light olive oil, `1 tbsp` minced garlic, `1 tbsp` dried oregano, salt, and black pepper.
+   2. [ ] Cut the `2 kg` chicken thighs into bite-sized pieces (or leave whole to chop after baking) and toss on a lined baking tray with `2 tbsp` cooking oil, `1 tbsp` minced garlic, `1 tbsp` dried oregano, salt, and black pepper.
    3. [ ] Bake the chicken for ~25–30 mins until cooked through, then chop if left whole and set aside to cool slightly.
    4. [ ] Put the `4` garlic bread baguettes in the oven for the last ~10–12 mins until golden and hot.
 2. **Boiled Eggs (~20 mins before lunch):**
@@ -55,5 +55,5 @@ Start **~45–50 mins before lunch** (or marinate and bake the chicken earlier i
 10. Chickpeas
 11. Black beans
 12. Parmesan
-13. Salad dressings (Caesar, Ranch, dairy-free honey mustard)
+13. Salad dressings (Caesar, Coleslaw, DF French, DF Italian, DF Roasted Sesame)
 14. Garlic bread

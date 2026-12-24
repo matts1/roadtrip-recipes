@@ -8,7 +8,7 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free zucchini & butt
 
 **Shared**
 * `2.5 kg` rigatoni or penne
-* `~3 tbsp` light olive oil *(`2 tbsp` pasta tossing / `2 tsp` vego zucchini sauce)*
+* `~3 tbsp` cooking oil *(`2 tbsp` pasta tossing / `2 tsp` vego zucchini sauce)*
 * Salt & black pepper
 
 **Meat (~20 servings)**
@@ -26,10 +26,11 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free zucchini & butt
 
 **Sides**
 * Grated parmesan
-* Shredded dairy-free cheese
-* `6` garlic bread baguettes *(use margarine-based e.g. Woolworths Essentials; check label is dairy-free)*
+* Tasty cheddar cheese, grated *(from block)*
+* Dairy-free cheddar, grated *(from block)*
+* `6` garlic bread baguettes *(use margarine-based e.g. Coles Simply Garlic Bread; check label is dairy-free)*
 * Mixed salad leaves
-* Salad dressings (Caesar, Ranch, dairy-free honey mustard)
+* Salad dressings (Caesar, Coleslaw, DF French, DF Italian, DF Roasted Sesame)
 
 ### Recipe
 
@@ -42,7 +43,7 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free zucchini & butt
    4. [ ] Dissolve `2` beef stock cubes in `500ml` boiling water, then stir into the pot with `1.4 kg` (`2` bottles) passata, salt, and black pepper.
    5. [ ] Simmer gently on low (partially covered, stirring every 10 mins) for ~45 mins until thick and rich.
 3. **Vego Zucchini & Butter Bean Sauce (~15 mins before eating, if zucchini is already grated):**
-   1. [ ] Fry grated zucchini over medium heat in `2 tsp` light olive oil (with some chilli flakes if available), add `2 tbsp` minced garlic, and cook for a few mins to meld flavours.
+   1. [ ] Fry grated zucchini over medium heat in `2 tsp` cooking oil (with some chilli flakes if available), add `2 tbsp` minced garlic, and cook for a few mins to meld flavours.
    2. [ ] Add the `3 cans` drained butter beans into the pan and warm through.
    3. [ ] Season with salt and generous black pepper, then remove from the heat.
    4. [ ] Squeeze in the juice of `1` lemon.
@@ -53,9 +54,9 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free zucchini & butt
    3. [ ] Put the garlic bread in the `190°C` oven (~14 mins before eating) to bake for ~10–12 mins until golden and hot.
    4. [ ] Boil `1.25 kg` pasta in each pot of boiling salted water (~12 mins before eating) per packet directions (~10–12 mins) until al dente.
    5. [ ] Drain the pasta well.
-   6. [ ] Toss the hot drained pasta immediately with `2 tbsp` light olive oil so it doesn't clump.
+   6. [ ] Toss the hot drained pasta immediately with `2 tbsp` cooking oil so it doesn't clump.
    7. [ ] Open 1–2 bags of mixed salad leaves (leave remaining bags sealed until needed) and put out all salad dressings on the side.
-   8. [ ] Set out bowls of grated parmesan and shredded dairy-free cheese.
+   8. [ ] Grate block tasty cheddar and block dairy-free cheddar into separate labelled bowls, and set out alongside grated parmesan.
 
 ### Production Line
 
@@ -63,8 +64,8 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free zucchini & butt
 2. Pasta
 3. Beef bolognese
 4. Zucchini & butter bean sauce (vego)
-5. Parmesan
+5. Parmesan & grated tasty cheddar
 6. Dairy-free cheese
 7. Garlic bread
 8. Mixed salad leaves
-9. Salad dressings (Caesar, Ranch, dairy-free honey mustard)
+9. Salad dressings (Caesar, Coleslaw, DF French, DF Italian, DF Roasted Sesame)

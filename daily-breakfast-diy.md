@@ -9,7 +9,8 @@ Self-serve breakfast bar across 4 mornings (leftovers from the previous day's me
 * Breakfast cereal (Weet-Bix, chocolate cereal)
 * Full cream milk
 * Lactose-free milk
-* Yogurt *(regular + lactose-free / dairy-free)*
+* Plant milk *(oat / soy / almond)*
+* Yogurt *(Greek + lactose-free vanilla)*
 * Sliced bread
 * Salted butter + plant butter
 * Block cheddar cheese + block dairy-free cheddar

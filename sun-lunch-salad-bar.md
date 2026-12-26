@@ -9,7 +9,7 @@ Build-your-own salad bar with iceberg lettuce, mixed leaves, marinated roast chi
 * `4` whole iceberg lettuces, chopped
 * Mixed salad leaves
 * `8` large tomatoes, diced
-* `6` Lebanese cucumbers, diced
+* `10` Lebanese cucumbers, diced
 * `4 cans` sweet corn, drained
 * `2 kg` chicken thigh fillets
 * `1 tbsp` jarred minced garlic *(for chicken marinade)*
@@ -37,7 +37,7 @@ Start **~45–50 mins before lunch** (or marinate and bake the chicken earlier i
    1. [ ] Boil the `21` eggs in a large pot of water for ~10 mins, then drain and cool in cold water (leave in shells so everyone peels their own).
 3. **Salad & Veg Prep (~20 mins before lunch):**
    1. [ ] Chop the `4` iceberg lettuces into large serving bowls.
-   2. [ ] Dice the `8` large tomatoes and `6` Lebanese cucumbers into separate bowls.
+   2. [ ] Dice the `8` large tomatoes and `10` Lebanese cucumbers into separate bowls.
    3. [ ] Dice the `1 kg` ham into a bowl.
    4. [ ] Open 1–2 bags of mixed salad leaves (leave remaining bags sealed until needed) and set out all dressings and parmesan on the side.
 

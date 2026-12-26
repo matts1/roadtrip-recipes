@@ -15,7 +15,7 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free zucchini & butt
 * `2.5 kg` beef mince
 * `3` brown onions, diced
 * `375ml` (`1½ cups`) red wine
-* `1.4 kg` tomato passata
+* `2.1 kg` tomato passata
 * `2` beef stock cubes + `500ml` (`2 cups`) boiling water
 
 **Vego (~6–8 servings)**
@@ -40,7 +40,7 @@ Buffet pasta dinner with lactose-free beef bolognese, dairy-free zucchini & butt
    1. [ ] Brown the `2.5 kg` beef mince in 2 batches (~6–8 mins per batch) in a dry large frying pan over high heat while someone dices the `3` brown onions, tipping each browned batch and its fat into a large pot.
    2. [ ] Cook the `3` diced onions in the pot over medium heat for ~6 mins until soft.
    3. [ ] Pour `375ml` red wine into the pot and bubble for 2–3 mins.
-   4. [ ] Dissolve `2` beef stock cubes in `500ml` boiling water, then stir into the pot with `1.4 kg` (`2` bottles) passata, salt, and black pepper.
+   4. [ ] Dissolve `2` beef stock cubes in `500ml` boiling water, then stir into the pot with `2.1 kg` passata, salt, and black pepper.
    5. [ ] Simmer gently on low (partially covered, stirring every 10 mins) for ~45 mins until thick and rich.
 3. **Vego Zucchini & Butter Bean Sauce (~15 mins before eating, if zucchini is already grated):**
    1. [ ] Fry grated zucchini over medium heat in `2 tsp` cooking oil (with some chilli flakes if available), add `2 tbsp` minced garlic, and cook for a few mins to meld flavours.

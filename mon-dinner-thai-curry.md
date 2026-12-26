@@ -17,12 +17,12 @@ Green chicken Thai curry and mild yellow vegetarian tofu-chickpea curry with jas
 
 **Meat (~20 servings)**
 * `2.5 kg` chicken thigh fillets, diced
-* `4 tins` Maesri Green Curry Paste *(or `4 tins` Maesri Red — check label for peanut traces)*
+* `4 tins` Maesri red Curry Paste
 
 **Vego (~8–10 servings — mild, dairy-free & vego)**
 * `900g` Coles Nature's Kitchen Firm Tofu, cubed
 * `2 cans` chickpeas, drained
-* `1 jar` (`230g`) Valcom Yellow Curry Paste *(mild, vegetarian/no shrimp paste, peanut-free — or `2 tins` Maesri Massaman if Eli prefers)*
+* `1 jar` (`230g`) Valcom Yellow Curry Paste
 
 **Sides**
 * `2 kg` (`2` boxes / `128` pcs) Pacific West Frozen Asian Banquet *(spring rolls & samosas are vego; **dim sims contain fish paste** — bake separately and label clearly)*

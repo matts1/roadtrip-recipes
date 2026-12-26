@@ -6,7 +6,7 @@ No-cook build-your-own Lebanese wraps with sliced ham, tinned tuna, any leftover
 
 ### Ingredients
 
-* `30` Lebanese bread rounds
+* `36` Lebanese bread rounds
 * `1 kg` sliced deli ham *(plus any leftover chicken from Sunday Salad Bar)*
 * `1.7 kg` (`4` large tins) tuna in springwater, drained
 * `2 cans` chickpeas, drained & rinsed
@@ -19,13 +19,13 @@ No-cook build-your-own Lebanese wraps with sliced ham, tinned tuna, any leftover
 * Dairy-free cheddar, grated *(from block)*
 * `2` whole iceberg lettuces, shredded
 * `8` large tomatoes, sliced
-* `6` Lebanese cucumbers, sliced
+* `10` Lebanese cucumbers, sliced
 
 ### Recipe
 
 1. [ ] Shred the `2` iceberg lettuces into a bowl.
 2. [ ] Slice the `8` tomatoes onto a platter.
-3. [ ] Slice the `6` Lebanese cucumbers onto a platter.
+3. [ ] Slice the `10` Lebanese cucumbers onto a platter.
 4. [ ] Grate block tasty cheddar and block dairy-free cheddar into separate labelled bowls.
 5. [ ] Set everything out along the production line right before serving (keep ham, tuna, leftover chicken, cheeses, hummus, and garlic aioli refrigerated until ready).
 

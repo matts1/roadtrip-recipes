@@ -12,8 +12,9 @@ BBQ or pan-fried beef and veggie burgers with simple toppings, oven fries, and a
 * Block dairy-free cheddar, sliced
 * `1` whole iceberg lettuce, shredded
 * `5` large tomatoes, sliced
+* `3–4` brown onions, sliced *(for BBQ caramelising or raw)*
 * Sliced dill pickles, drained
-* Tomato sauce, whole-egg mayonnaise & garlic aioli *(check mayo & aioli are dairy-free)*
+* Tomato sauce, BBQ sauce, whole-egg mayonnaise & garlic aioli *(check mayo & aioli are dairy-free)*
 
 **Meat (20 servings)**
 * `20` beef burger patties
@@ -35,11 +36,11 @@ BBQ or pan-fried beef and veggie burgers with simple toppings, oven fries, and a
    2. [ ] Bake the `2.5 kg` oven fries per packet instructions (use 2 lined trays at a time so fries stay crisp).
 3. **Cold Prep (~20 mins before):**
    1. [ ] Shred the `1` iceberg lettuce into a bowl.
-   2. [ ] Slice the `5` large tomatoes onto a plate.
+   2. [ ] Slice the `5` large tomatoes and `3–4` brown onions onto plates.
    3. [ ] Slice enough block tasty cheese and block dairy-free cheddar for burgers onto separate labelled plates.
    4. [ ] Open 1–2 bags of mixed salad leaves (leave remaining bags sealed until needed) and put all dressings out on the side.
 4. **Cook Patties (~20 mins before):**
-   1. [ ] Cook the `20` beef patties and `4` veggie patties on the BBQ or in frying pans, keeping the veggie patties separate with their own tongs/spatula.
+   1. [ ] Cook the `20` beef patties, `4` veggie patties, and sliced brown onions on the BBQ or in frying pans, keeping the veggie patties separate with their own tongs/spatula.
 
 ### Production Line
 
@@ -51,7 +52,8 @@ BBQ or pan-fried beef and veggie burgers with simple toppings, oven fries, and a
 6. Dairy-free cheese slices
 7. Shredded lettuce
 8. Sliced tomatoes
-9. Sliced dill pickles
-10. Oven fries
-11. Mixed salad leaves & dressings (Caesar, Coleslaw, DF French, DF Italian, DF Roasted Sesame)
-12. Sauces (tomato sauce, mayonnaise, garlic aioli)
+9. Grilled / sliced onions
+10. Sliced dill pickles
+11. Oven fries
+12. Mixed salad leaves & dressings (Caesar, Coleslaw, DF French, DF Italian, DF Roasted Sesame)
+13. Sauces (tomato sauce, BBQ sauce, mayonnaise, garlic aioli)

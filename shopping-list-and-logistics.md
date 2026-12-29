@@ -74,8 +74,8 @@
 | **Jarred minced garlic** | **`1 small jar`** | Sat D (`2 tbsp`), Sun L (`1 tbsp` marinade) | — | Buy |
 | **Dried oregano** | **`1 small jar`** | Sun L (`1 tbsp` chicken marinade) | Candice likely has an unopened bottle | BYO – Candice *(confirm)* |
 | **Red wine** *(Liquorland / bottle shop)* | **`750 ml`** | Sat D (`375 ml` bolognese) | Get cheapest bottle — or skip if using Coles Mum's Sause Bolognese | Buy *(optional)* |
-| **Maesri Green Curry Paste** | **`~450 g`** (`4` tins) | Mon D (meat curry) | **Check label for peanut traces** (Shaun) | Buy |
-| **Valcom Yellow Curry Paste** *(or Maesri Massaman)* | **`230 g`** (`1` jar) | Mon D (vego mild curry) | **Check with Eli:** swap for `2` tins **Maesri Massaman** (vegan & peanut-free ingredients; check trace warning) | Buy |
+| **Maesri Red Curry Paste** | **`~450 g`** (`4` tins) | Mon D (meat curry) | **Check label for peanut traces** (Shaun) | Buy |
+| **Valcom Yellow Curry Paste** | **`230 g`** (`1` jar) | Mon D (vego mild curry) | Mild, vegetarian (no shrimp paste), peanut-free | Buy |
 | **Coconut cream** | **`2.4 L`** (`6` cans) | Mon D (`1.6 L` meat + `800 ml` vego) | — | Buy |
 | **Soy sauce** | **`1 bottle`** | Mon D (`4 tbsp` across curries) | Dairy-free & peanut-free | Buy |
 | **Canned sweet corn** | **`3.6–4.4 kg`** (`9–11` cans) | Sun L (`1.6 kg`), Mon L (`1.6 kg`), Tue D (`1.2 kg`) | Leftovers roll Sun L → Mon L → Tue D | Buy |

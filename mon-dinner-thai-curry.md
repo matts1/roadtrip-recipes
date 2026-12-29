@@ -2,7 +2,7 @@
 
 ### Overview
 
-Green chicken Thai curry and mild yellow vegetarian tofu-chickpea curry with jasmine rice and baked Asian finger food (dairy-free and peanut-free; dim sims contain fish).
+Red chicken Thai curry and mild yellow vegetarian tofu-chickpea curry with jasmine rice and baked Asian finger food (dairy-free and peanut-free; dim sims contain fish).
 
 ### Ingredients
 
@@ -17,7 +17,7 @@ Green chicken Thai curry and mild yellow vegetarian tofu-chickpea curry with jas
 
 **Meat (~20 servings)**
 * `2.5 kg` chicken thigh fillets, diced
-* `4 tins` Maesri red Curry Paste
+* `4 tins` Maesri Red Curry Paste
 
 **Vego (~8–10 servings — mild, dairy-free & vego)**
 * `900g` Coles Nature's Kitchen Firm Tofu, cubed
@@ -39,12 +39,12 @@ Start **~45 mins before serving** (prep takes ~20–25 mins before cooking):
    3. [ ] Chop the `6` capsicums, slice the `5` zucchinis, and trim/halve the `600g` green beans into bite-sized pieces (split `4:2` capsicums, `3:2` zucchinis, and `400g:200g` green beans between meat and vego pots).
    4. [ ] Cube the `900g` firm tofu into bite-sized pieces.
 3. **Meat Curry (~25 mins before):**
-   1. [ ] Heat `1 tbsp` cooking oil in a very large pot over medium-high heat and fry `4 tins` Maesri Green Curry Paste for 1–2 mins until fragrant.
+   1. [ ] Heat `1 tbsp` cooking oil in a very large pot over medium-high heat and fry `4 tins` Maesri Red Curry Paste for 1–2 mins until fragrant.
    2. [ ] Add the diced chicken and cook dry/seared for ~5–6 mins until lightly browned on the outside.
    3. [ ] Add `4 cans` coconut cream, `2 tbsp` soy sauce, `4` chopped capsicums, `3` sliced zucchinis, and `400g` halved green beans.
    4. [ ] Simmer for ~12–15 mins (stirring occasionally) until the chicken is cooked through and veggies are tender.
 4. **Vego Curry (~20 mins before):**
-   1. [ ] Heat `1 tbsp` cooking oil in a large pot over medium-high heat and fry `1 jar` Valcom Yellow Curry Paste (or `2 tins` Maesri Massaman) for 1–2 mins until fragrant.
+   1. [ ] Heat `1 tbsp` cooking oil in a large pot over medium-high heat and fry `1 jar` Valcom Yellow Curry Paste for 1–2 mins until fragrant.
    2. [ ] Add the `2 cans` coconut cream, `2 tbsp` soy sauce, `900g` cubed tofu, `2 cans` chickpeas, `2` chopped capsicums, `2` sliced zucchinis, and `200g` halved green beans.
    3. [ ] Simmer gently for ~10–12 mins (stirring gently so tofu stays intact) until veggies are tender.
 5. **Entrees (~20 mins before):**
@@ -55,6 +55,6 @@ Start **~45 mins before serving** (prep takes ~20–25 mins before cooking):
 
 1. Bowls
 2. Jasmine rice
-3. Green chicken Thai curry
+3. Red chicken Thai curry
 4. Mild yellow tofu & chickpea curry (vego)
 5. Baked spring rolls & samosas (vego) + dim sims (separate plate — contains fish)
